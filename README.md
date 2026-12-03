@@ -1,6 +1,6 @@
 👋 Hi there 👋
 
- ✨ I'm a junior backend web dev ✨
+ ✨ I'm a web developer and SDET ( or QA automation engineer) ✨
 
 where I am now: 
 
